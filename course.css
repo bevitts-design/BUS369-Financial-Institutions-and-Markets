@@ -89,11 +89,6 @@ footer { padding: 24px 0 34px; font-size: .95rem; flex-wrap: wrap }
 .m01-links > div {display: grid; grid-template-columns: 9.5rem minmax(0,1fr); gap: .3rem; border-top: 1px solid var(--line); padding: 12px 0}
 .m01-links > div > div {display: flex; gap: .55rem 1.7rem; flex-wrap: wrap}
 .m01-links a {margin: 0}
-#missing-shares {background: #f2f8fb; margin-top: 8px; border-radius: 8px}
-#missing-shares summary {grid-template-columns: 1fr auto; padding: 12px 16px; font-size: 1rem}
-#missing-shares:not([open]) summary::after {content:"+"}
-#missing-shares > div {padding: 0 16px 16px; max-width: 78ch}
-#missing-shares p + p {margin-top: 10px; color: var(--navy)}
 @media (max-width: 800px) {
   .m01-links > div {grid-template-columns: 1fr}
   .m01-links > div > div {flex-direction: column; align-items: flex-start}
