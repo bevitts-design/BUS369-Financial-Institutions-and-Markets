@@ -81,3 +81,26 @@ footer { padding: 24px 0 34px; font-size: .95rem; flex-wrap: wrap }
   .caption, article p { margin-inline: 5px }
   footer { font-size: .84rem }
 }
+
+/* M01 student materials */
+#m01 {scroll-margin-top: 20px}
+.m01-content {grid-column: 2 / -1; min-width: 0}
+.m01-links {margin: 16px 0 8px}
+.m01-links > div {display: grid; grid-template-columns: 9.5rem minmax(0,1fr); gap: .3rem; border-top: 1px solid var(--line); padding: 12px 0}
+.m01-links > div > div {display: flex; gap: .55rem 1.7rem; flex-wrap: wrap}
+.m01-links a {margin: 0}
+#missing-shares {background: #f2f8fb; margin-top: 8px; border-radius: 8px}
+#missing-shares summary {grid-template-columns: 1fr auto; padding: 12px 16px; font-size: 1rem}
+#missing-shares:not([open]) summary::after {content:"+"}
+#missing-shares > div {padding: 0 16px 16px; max-width: 78ch}
+#missing-shares p + p {margin-top: 10px; color: var(--navy)}
+@media (max-width: 800px) {
+  .m01-links > div {grid-template-columns: 1fr}
+  .m01-links > div > div {flex-direction: column; align-items: flex-start}
+  .m01-links a {padding: 3px 0}
+}
+@media (max-width: 520px) {
+  #m01 {grid-template-columns: 1fr}
+  .m01-content {grid-column: 1}
+  .m01-content a {overflow-wrap: anywhere}
+}
