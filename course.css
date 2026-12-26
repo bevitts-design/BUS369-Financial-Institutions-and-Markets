@@ -85,20 +85,30 @@ footer { padding: 24px 0 34px; font-size: .95rem; flex-wrap: wrap }
   footer { font-size: .84rem }
 }
 
-/* M01 student materials */
-#m01, #m02 {scroll-margin-top: 20px}
-.m01-content {grid-column: 2 / -1; min-width: 0}
-.m01-links {margin: 16px 0 8px}
-.m01-links > div {display: grid; grid-template-columns: 9.5rem minmax(0,1fr); gap: .3rem; border-top: 1px solid var(--line); padding: 12px 0}
-.m01-links > div > div {display: flex; gap: .55rem 1.7rem; flex-wrap: wrap}
-.m01-links a {margin: 0}
+/* Module availability and student materials */
+#modules li {scroll-margin-top: 20px}
+.module-content {grid-column: 2 / -1; min-width: 0}
+.module-links {margin: 16px 0 8px}
+.module-links > div {display: grid; grid-template-columns: 9.5rem minmax(0,1fr); gap: .3rem; border-top: 1px solid var(--line); padding: 12px 0}
+.module-links > div > div {display: flex; gap: .55rem 1.7rem; flex-wrap: wrap}
+.module-links a {margin: 0}
 @media (max-width: 800px) {
-  .m01-links > div {grid-template-columns: 1fr}
-  .m01-links > div > div {flex-direction: column; align-items: flex-start}
-  .m01-links a {padding: 3px 0}
+  .module-links > div {grid-template-columns: 1fr}
+  .module-links > div > div {flex-direction: column; align-items: flex-start}
+  .module-links a {padding: 3px 0}
 }
 @media (max-width: 520px) {
-  #m01, #m02 {grid-template-columns: 1fr}
-  .m01-content {grid-column: 1}
-  .m01-content a {overflow-wrap: anywhere}
+  #modules li {grid-template-columns: 1fr}
+  .module-content {grid-column: 1}
+  .module-content a {overflow-wrap: anywhere}
 }
+.module-heading {display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:.25rem .8rem; margin-bottom:.25rem}
+.status {font-size:.8rem; font-weight:680; color:var(--muted); background:#edf2f5; padding:.14rem .65rem; border-radius:1rem}
+.available {color:#006345; background:#e0f6ed}
+.current-module {background:#eff9f6; box-shadow:inset 4px 0 var(--green)}
+.current-module .status {background:var(--green); color:white}
+.module-links .current-lesson strong {color:var(--green)}
+.module-links .current-lesson strong small {display:block}
+.pair > .note:only-child {grid-column:1/-1}
+.locked {max-width:640px; margin:12vh auto; padding:2rem}
+.locked h1 {font-size:2.5rem}
