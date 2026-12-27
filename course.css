@@ -112,3 +112,31 @@ footer { padding: 24px 0 34px; font-size: .95rem; flex-wrap: wrap }
 .pair > .note:only-child {grid-column:1/-1}
 .locked {max-width:640px; margin:12vh auto; padding:2rem}
 .locked h1 {font-size:2.5rem}
+
+/* Spring schedule */
+#schedule dl, #schedule dd { margin: 0 }
+#schedule .exams { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: #31597a; border-radius: 12px; overflow: hidden; margin-bottom: 20px }
+.exams > div { padding: 19px 24px; background: var(--navy); color: white }
+.exams dt { color: var(--pale); font-weight: 750; margin-bottom: 3px }
+.unit-question { padding: 15px 24px; background: #eef8f5; font-weight: 650; color: #005c43 }
+.weeks > div { border-top: 1px solid var(--line); display: grid; grid-template-columns: 8rem minmax(0,1fr); gap: 10px; padding: 17px 24px }
+.weeks dt, .weeks time { font-weight: 720 }
+.weeks dt span, .weeks time, .focus-question { display: block }
+.weeks dt span { color: var(--green); font-size: .84rem }
+.weeks dd { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px }
+.weeks time { color: var(--muted); font-size: .9rem; margin-bottom: .2rem }
+.focus-question { color: var(--muted); margin-top: .4rem; font-size: .95rem }
+.weeks .pause { background: #eef5fa }
+.weeks .pause dd { display: block }
+.weeks .pause:last-child { border-radius: 0 0 12px 12px }
+.test-date { color: #006345; font-weight: 730 }
+@media(max-width:800px) {
+  nav { flex-wrap: wrap; gap: 2px 16px; justify-content: center }
+  #schedule .exams { grid-template-columns: 1fr }
+  .exams > div, .unit-question, .weeks > div { padding: 14px 16px }
+  .weeks > div { grid-template-columns: 1fr }
+  .weeks dt span { display: inline; margin-left: .7rem }
+}
+@media(max-width:600px) {
+  .weeks dd { grid-template-columns: 1fr; gap: 14px }
+}
