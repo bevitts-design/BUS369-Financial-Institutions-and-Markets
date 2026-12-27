@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Something Went Wrong With My Trade · BUS369</title>
+<style>
+:root{--ink:#092f51;--navy:#00325d;--teal:#00664f;--muted:#46617a;--line:#ccdae3;--air:#edf4f8;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#f3f7f9}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #a8bfcd;padding:10px 16px;font-weight:650;border-radius:7px}button:hover{background:var(--air)}:focus-visible{outline:3px solid #c87c12;outline-offset:3px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.13}h1{font-size:clamp(28px,3vw,45px);font-weight:normal;letter-spacing:-.025em;margin:12px 0}h2{font-size:clamp(24px,2.1vw,32px);margin:10px 0}h3{font-size:21px}header{background:var(--navy);color:white;border-bottom:4px solid #33b391}
+.wrap,main{max-width:1220px;margin:auto;padding:24px 32px}.row,nav,.head,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.eyebrow,small,.index{font:bold 12px/1.4 system-ui;letter-spacing:.09em;text-transform:uppercase}.eyebrow{color:#a8ebd6}header p{color:#e2f2fb}header .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:22px}
+#meter{width:198px;display:flex;align-items:stretch;flex-direction:column;gap:8px}#meter button{background:#ffffff11;color:white;border-color:#90b6cd}#meter button:hover{background:#ffffff26}#meter small{color:#cae6f1;font-size:11px}progress{accent-color:#61e3b8;height:8px;width:100%;margin-bottom:5px;border:0;border-radius:5px;overflow:hidden}progress::-webkit-progress-bar{background:#365977}progress::-webkit-progress-value{background:#61e3b8}
+nav{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;margin-bottom:20px}nav button{padding:11px;text-align:left;display:flex;align-items:center;gap:9px;font-size:14px;line-height:1.2;height:100%;min-height:57px;border-color:var(--line)}nav button[aria-current]{background:var(--teal);color:white;border-color:var(--teal)}.num{display:inline-grid;place-items:center;min-width:25px;height:25px;border:1px solid #afc5ce;border-radius:100px;font:600 13px system-ui}.done{background:#bef2df;color:#0d543e;border-color:transparent}
+.grid{display:grid;grid-template-columns:1fr 1.05fr;gap:24px;align-items:start}.panel{background:white;border-radius:12px;border:1px solid var(--line);box-shadow:0 4px 10px #19375406;padding:24px;min-width:0}
+.index,small{color:var(--teal)}.sub,.support{color:var(--muted);font-size:14px}.order{border-radius:8px;background:#eaf3f9;display:flex;align-items:center;justify-content:space-between;padding:13px 16px;gap:10px;margin:20px 0 24px}.order b{font:700 23px Georgia}.order span{font-weight:600}.order small{display:block;font-size:10px;color:#3b5876;margin-bottom:4px}
+#docs{display:flex;margin-top:12px;gap:8px;flex-wrap:wrap}#docs button{font-size:14px;padding:9px 13px}#docs [aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+#paper{background:#fffcf3;border:1px solid #dfdac9;border-top:4px solid #d6ac5f;border-radius:4px;padding:16px 18px;margin:12px 0;box-shadow:0 3px 0 #f4f1e8}
+#paper .row{font:bold 12px ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;gap:6px;color:#6c5426}dl{margin:12px 0 0}#paper dl div{display:grid;grid-template-columns:40% 1fr;gap:8px;border-top:1px dashed #d7cfae;padding:10px 0}dt{font-size:14px;color:#4a5f70}dd{margin:0;font-weight:600}#paper dd{text-align:right}
+label{display:block;font-size:15px;font-weight:650;margin:14px 0 5px}textarea,input{border:1px solid #aac0cf;border-radius:6px;background:#fbfdff;padding:9px 11px;width:100%;display:block}textarea{min-height:66px;resize:vertical;line-height:1.35}textarea::placeholder{color:#61788b}textarea:focus,input:focus{border-color:var(--teal);background:white}#form h2{margin:0}.primary{background:var(--teal);color:white;border:1px solid var(--teal)}.primary:hover{background:#004f3d}.actions{margin-top:18px}.support{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:15px}.link{background:none;border:none;text-decoration:underline;padding:6px;white-space:nowrap}.head{margin-bottom:18px}.evidence{font-size:14px;margin-top:5px}.answer{margin-top:16px;border-top:1px solid var(--line);padding:18px 0;break-inside:avoid}.answer dl{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.answer dd{font-weight:400;white-space:pre-wrap;overflow-wrap:anywhere}.answer dt{font-weight:700;color:var(--teal);margin-bottom:4px}#name{max-width:360px}.sub{margin-top:5px}
+[hidden]{display:none!important}
+@media(max-width:960px){nav{grid-template-columns:repeat(3,1fr)}.grid{gap:14px}.wrap,main{padding:20px}.panel{padding:18px}.order{flex-wrap:wrap}.order b{font-size:20px}}
+@media(max-width:760px){header .wrap,.grid{grid-template-columns:1fr}header .wrap{gap:12px}#meter{width:100%;display:grid;grid-template-columns:1fr auto;align-items:center}#meter button{grid-area:1/2/3/3;font-size:14px}.wrap,main{padding:14px}nav{grid-template-columns:repeat(2,1fr)}nav button{padding:8px;min-height:46px;font-size:13px}.panel{padding:16px}.answer dl{grid-template-columns:1fr}.support{flex-wrap:wrap}.order{margin:16px 0}.order b{font-size:18px}.order span{font-size:14px}#paper{padding:14px}h1{font-size:28px}}
+@media print{body,:root{background:white;color:#111;font-size:10pt}header,nav,#work,.support,#summary button,#summary .head,#summary label,#name,#help{display:none!important}main,.panel{box-shadow:none;border:0;margin:0;padding:0}#summary{display:block!important}.evidence,.answer .sub{font-size:9pt;margin-top:2pt;line-height:1.25}.answer{margin-top:4pt;padding:6pt 0}.answer dl{margin-top:5pt}.answer dl{gap:6pt;grid-template-columns:repeat(2,1fr)}.answer dt{font-size:9pt}.answer h3{font-size:13pt}.answer dd{min-height:28pt}.answer:nth-child(4){break-before:page}@page{size:letter;margin:.55in}}
+</style></head>
+<body><header><div class="wrap"><div><div class="eyebrow">BUS369 &nbsp; / &nbsp; M01 · Lesson 02 &nbsp; / &nbsp; Trade investigation</div>
+<h1>Something Went Wrong With My Trade</h1><p>One Apple order, six separate cases. Check the records and decide what to do before you compare answers.</p></div>
+<div id="meter"><small id="count" aria-live="polite"></small><progress max="6" value="0" aria-label="Cases completed"></progress><button id="review">Review &amp; download</button></div></div></header>
+<main><noscript>Enable JavaScript to use the trade records and response sheet.</noscript><nav aria-label="Cases" id="cases"></nav>
+<div id="work" class="grid">
+<section class="panel"><div class="index" id="caseNo"></div><h2 id="caseTitle" tabindex="-1"></h2><p id="story"></p>
+<div class="order"><div><small>Original order</small><span>Apple · AAPL</span></div><div><small>Buy</small><span>10 × $200</span></div><div><small>Before fees</small><b>$2,000</b></div></div>
+<h3>Inspect the records</h3><div id="docs" role="group" aria-label="Choose a document"></div><div id="paper" aria-live="polite"></div>
+<p class="sub">These are fictional records. Each case starts from the original order. Ignore fees and taxes.</p></section>
+<section id="form" class="panel"><div class="row"><h2>Your decision</h2><small id="fieldCount" aria-live="polite"></small></div><p class="sub">Read both records. Use short phrases and cite the detail that guided your decision.</p><div id="inputs"></div><div class="actions"><button id="previous">← Previous</button><button id="next" class="primary">Next case →</button></div></section>
+</div>
+<section class="panel" id="summary" hidden><div class="head"><button id="resume">← Back to case</button><div class="row"><button id="print">Print / Save PDF</button><button class="primary" id="download">Download response sheet</button></div></div>
+<h2 tabindex="-1" id="summaryTitle">Your trade decisions</h2><p id="help" class="sub">Review all six cases. Download an HTML copy or print to PDF. Blank fields stay open for writing on paper. Nothing is submitted automatically.</p><label for="name">Name (optional, for your copy only)</label><input type="text" id="name" maxlength="80" autocomplete="off"><p id="baseline">Each case starts with 10 Apple shares at $200 each, or $2,000 before fees.</p><div id="report"></div></section>
+<footer class="support"><span id="saved"></span><button id="clear" class="link">Clear responses</button></footer>
+</main>
+<script>
+'use strict';
+const cases=[["The seller", "Whose shares did you buy?", "The firm filled the order itself. Identify its role in this trade and who received your payment.", [["Confirmation", [["Order", "AAPL · Buy 10 at $200"], ["Source of shares", "Firm’s own inventory"], ["Total debit", "$2,000"]]], ["Client agreement", [["Services", "Arranges trades for clients"], ["Other services", "May trade for its own account"]]]]], ["Two records", "Do the records agree?", "Your account has a larger debit than you expected. Compare the records and quantify any difference.", [["Order receipt", [["Order", "B14 · Accepted"], ["Quantity", "10 Apple shares"], ["Price", "$200 each"]]], ["Confirmation", [["Order", "B14 · Executed"], ["Quantity", "12 Apple shares"], ["Price", "$200 each"]]]]], ["A lower balance", "What changed in the account?", "Start again at $2,000. Apple’s price falls 30%. Work out the remaining value and dollar loss. Who bears it?", [["Positions", [["Holding", "Apple common stock"], ["Shares held", "10"], ["Price change", "−30% from purchase"]]], ["Firm update", [["Firm status", "Operating normally"], ["Transfers", "None"], ["Cash withdrawals", "None"]]]]], ["Missing shares", "Where did the position go?", "The firm has failed. Compare your statement with the liquidation notice. What evidence would you keep?", [["Statement", [["Last settled position", "10 Apple shares"], ["Later sales or transfers", "None"], ["Account", "Individual cash account"]]], ["Notice", [["Firm", "SIPC member in liquidation"], ["Position located", "0 Apple shares"], ["Notice from", "Court-appointed trustee"]]]]], ["A promise", "Would you place the order?", "Rewind to just before the trade. Your representative sends a message and points to an Apple filing. Decide whether to proceed.", [["Message", [["From", "Brokerage representative"], ["Message", "“I guarantee a 10% return on these shares. You can’t lose.”"]]], ["Filing", [["Document", "Annual report filed with the SEC"], ["Contents", "Financial statements and business risks"]]]]], ["An order by phone", "Who can take your order?", "Rewind again. An intern offers to accept your order on the phone. What must you check before giving instructions?", [["Staff profile", [["Job", "Summer intern"], ["Exam passed", "SIE"], ["Other qualification exams", "None"]]], ["Registration", [["Active registrations", "None"], ["Proposed task", "Accept a customer’s securities order"]]]]]], fields=["Responsible party and role", "Decisive record and fact", "Protection or authority", "First action"];
+const $=id=>document.getElementById(id), key='bus369.m01.l02.records.v1';
+const empty=()=>cases.map(()=>fields.map(()=>''));
+let answers=empty(),current=0,reviewing=false;
+const clean=t=>t.trim().length>0;
+const complete=i=>answers[i].every(clean);
+function el(tag,text,klass){const n=document.createElement(tag);n.textContent=text;if(klass)n.className=klass;return n}
+try{const old=JSON.parse(localStorage.getItem(key));if(old?.length===6&&Array.isArray(old)&&old.every(row=>Array.isArray(row)&&row.length===4&&row.every(t=>typeof t==='string')))answers=old}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(answers));$('saved').textContent='Responses stay in this browser. Download your work and clear it before leaving a shared device.'}catch{$('saved').textContent='Storage is unavailable. Download your work before closing this tab.'}}
+function status(){
+ let total=cases.filter((_,i)=>complete(i)).length;
+ $('count').textContent=total+' of 6 cases complete';document.querySelector('progress').value=total;
+ $('fieldCount').textContent=answers[current].filter(clean).length+' of 4 fields';
+ [...$('cases').children].forEach((b,i)=>{let n=b.firstChild;n.textContent=complete(i)?'✓':i+1;n.classList.toggle('done',complete(i));b.setAttribute('aria-label','Case '+(i+1)+', '+cases[i][0]+(complete(i)?', complete':''));if(!reviewing&&current===i)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')})
+}
+cases.forEach(([title],i)=>{const b=el('button','');b.append(el('span',i+1,'num'),el('span',title));b.onclick=()=>openCase(i);$('cases').append(b)});
+function showDoc(index){
+ const [title,rows]=cases[current][3][index], paper=$('paper'),dl=el('dl',''),head=el('div','','row');
+ head.append(el('span',title),el('span','File '+(current+1)+' / '+String.fromCharCode(65+index)));
+ rows.forEach(([key,value])=>{let r=el('div','');r.append(el('dt',key),el('dd',value));dl.append(r)});
+ paper.replaceChildren(head,dl);
+ [...$('docs').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+}
+function openCase(i,focus=true){
+ current=i;reviewing=false;$('summary').hidden=true;$('work').hidden=false;
+ const [label,title,story,docs]=cases[i];$('caseNo').textContent='Case 0'+(i+1)+'  /  '+label;$('caseTitle').textContent=title;$('story').textContent=story;
+ $('docs').replaceChildren();docs.forEach(([label],n)=>{const b=el('button',label);b.onclick=()=>showDoc(n);$('docs').append(b)});showDoc(0);
+ $('inputs').replaceChildren();
+ const hints=['Who is involved and in what capacity?','Which document and detail matter most?','What rule, limit or permission applies?','What would you do first, and why?'];
+ fields.forEach((field,j)=>{const label=el('label',field),box=el('textarea','');label.htmlFor=box.id='field'+j;box.rows=2;box.value=answers[i][j];box.placeholder=hints[j];box.oninput=()=>{answers[i][j]=box.value;status();save()};$('inputs').append(label,box)});
+ $('previous').hidden=i===0;$('next').textContent=i===5?'Review responses →':'Next case →';status();
+ if(focus){$('caseTitle').focus({preventScroll:true});$('cases').scrollIntoView({block:'start'})}
+}
+function buildReport(){
+ const out=$('report');out.replaceChildren();
+ cases.forEach(([short,title,story,docs],i)=>{
+ let a=el('article','','answer'),row=el('div','','row'),dl=el('dl',''),edit=el('button','Edit case '+(i+1),'link');
+ edit.onclick=()=>openCase(i);row.append(el('h3',(i+1)+' · '+title),edit);
+ fields.forEach((f,j)=>{let d=el('div','');d.append(el('dt',f),el('dd',answers[i][j].trim()||'______________________'));dl.append(d)});
+ a.append(row,el('p',story,'sub'));
+ docs.forEach(([name,rows])=>{const line=el('p','','evidence');line.append(el('b',name+' · '),document.createTextNode(rows.map(([k,v])=>k+' — '+v).join(' / ')));a.append(line)});
+ a.append(dl);out.append(a)
+ });
+ $('summaryTitle').textContent='BUS369 · M01_L02 · Trade decisions'+($('name').value.trim()?' — '+$('name').value.trim():'');
+}
+function summary(){reviewing=true;$('work').hidden=true;$('summary').hidden=false;buildReport();status();$('summaryTitle').focus({preventScroll:true});$('summary').scrollIntoView()}
+$('previous').onclick=()=>openCase(current-1);$('next').onclick=()=>current===5?summary():openCase(current+1);$('resume').onclick=()=>openCase(current);
+$('review').onclick=summary;$('name').oninput=buildReport;$('print').onclick=()=>window.print();window.onbeforeprint=buildReport;
+$('download').onclick=()=>{
+ buildReport();const page=$('report').cloneNode(true);page.querySelectorAll('button').forEach(b=>b.remove());
+ const file='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BUS369 · Trade decisions</title>'+document.querySelector('style').outerHTML+'</head><body><main><section class="panel">'+$('summaryTitle').outerHTML+$('baseline').outerHTML+page.outerHTML+'</section></main></body></html>';
+ const link=el('a','');link.href=URL.createObjectURL(new Blob([file],{type:'text/html;charset=utf-8'}));link.download='BUS369-M01-L02-Trade-Responses.html';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),60000)
+};
+$('clear').onclick=()=>{if(confirm('Clear all six cases and your name from this browser? Download a copy first if you need it.')){answers=empty();$('name').value='';save();buildReport();openCase(0)}};
+openCase(0,false);save();
+</script></body></html>
