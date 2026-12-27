@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Returns and conduct · BUS369 M05</title><style>
+ *{box-sizing:border-box}body{background:#eaf1f6;color:#00325d;margin:0;font:17px/1.5 system-ui,sans-serif}
+ button{font:inherit;cursor:pointer;background:white;color:#00325d;border:1px solid #9ab8cb;border-radius:6px;padding:7px 12px;min-height:42px}
+ 
+.stage{inset:0}.stage>*{position:absolute;display:flex;align-items:center;white-space:pre;margin:0;line-height:1.22;object-fit:cover}
+.stage table{display:table;table-layout:fixed;border-collapse:collapse;white-space:pre-line}td,th{padding:6px 15px;text-align:left;border:2px solid white}th{background:#00325d;color:white}td{background:#e7f4fb}tr:nth-child(odd) td{background:#f2f8fa}
+.viewer article,.reading .stage{display:none!important}.reading article{color:#00325d;background:white;padding:1em!important;margin:0!important;border-radius:5px}.reading section{padding:10px}.reading h2{font-size:1.5em;line-height:1.15}.reading img{width:100%}.reading table{width:100%;border-collapse:collapse}
+.reading td,.reading th{padding:.6em;font-size:.95em}
+@media(max-width:600px){.reading tr,.reading td{display:block}.reading th{display:none}.reading td:before{content:attr(data-label);display:block;font-weight:bold;color:#006444}.reading header{scroll-margin:100px}.reading section{scroll-margin-top:140px}}
+dialog{max-width:min(95vw,880px);width:100%;max-height:90dvh;border:0;border-radius:10px;color:#00325d;padding:0 24px 22px}
+dialog::backdrop{background:#001f3ad9}dialog nav{display:flex;gap:.5em;flex-wrap:wrap;position:sticky;top:0;align-items:center;background:white;padding:12px 0;border-bottom:2px solid #bad7e6}
+dialog h2{font: bold 2em Georgia,serif}dialog a{color:#00674b;font-weight:bold;margin-right:1em}dialog label{display:block;margin:12px 0}input,textarea{display:block;max-width:100%;width:100%;padding:8px;font:inherit;border:1px solid #9ab8cb;border-radius:4px}dialog fieldset{border:1px solid #b9d7e2;margin:14px 0;padding:14px;min-width:0}dialog legend{font-weight:bold}dialog fieldset>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:0 14px}
+dialog button:first-child,#desk{background:#006e4e;color:white}#status{color:#00674b;font-size:.86em}dialog [hidden]{display:none!important}
+@media print{dialog{display:none!important}}
+
+ dialog[open]{position:relative;max-height:none;margin:2vh auto;overflow:visible}dialog nav{z-index:1;flex-wrap:wrap}
+ dialog h2{margin:.6em 0}dialog a{display:inline-block;padding:.4em 0}
+ @media(max-width:600px){dialog[open]{padding:0 12px 16px}dialog nav{position:static}button{font-size:.9rem}}
+ </style></head><body><dialog open aria-label="Trading Desk"><nav><a href="../../index.html#m05">← BUS369 · M05</a><button id="save">Save a copy</button><button id="load">Open saved file</button><input hidden type="file" id="file" accept=".json"><span role="status" id="status"></span></nav><h2>The Trading Desk · Returns and conduct</h2><p><strong>Before class</strong> Read Malkiel on efficient markets and Kaplan on corporate actions, total return and insider trading. What evidence would change your mind about a manager?</p><div class="files"></div><p>Fictional AAPL case. Responses stay on this device. Save a copy as a JSON file to move your work between lessons. Nothing is submitted automatically.</p><label>What percentage of the 2021 top-half large-cap funds stayed there through 2025?<input id="prediction"></label><h3>March 3 comparison</h3><p>Open your saved March 1 JSON file and use ticket A if it was a market purchase. Otherwise enter the common ticket shown in class. Enter the first update when announced. Use a 0.80% annual fee on starting wealth for 2 days out of 365. The S&P 500 ETF earned 1.20% net over those dates.</p><button id="common">Use the common ticket instead</button><fieldset><legend>Portfolio and benchmark</legend><div><label>Original share count<input id="v6"></label><label>Fill price per share<input id="v7"></label><label>Unspent cash<input id="v8"></label><label>Dividend per old share<input id="v9"></label><label>New shares per old share<input id="v10"></label><label>Price after the split<input id="v11"></label><label>Starting wealth<input id="v12"></label><label>Post-split shares<input id="v13"></label><label>Adjusted basis per share<input id="v14"></label><label>Total dividend<input id="v15"></label><label>Ending cash<input id="v16"></label><label>Stock value<input id="v17"></label><label>Gross ending wealth<input id="v18"></label><label>Gross return<input id="v19"></label><label>Two-day fee<input id="v23"></label><label>Net return<input id="v24"></label><label>Net excess return (percentage points)<input id="v26"></label><label>Gain check<input id="v27"></label></div></fieldset><h3>Individual decisions</h3><label>Before the second update, does your result establish skill? Cite one piece of evidence.<textarea rows="3" id="d20"></textarea></label><label>After the second update, decide whether to trade. Identify the legal standard, the facts and who bears the risk.<textarea rows="3" id="d21"></textarea></label><label>State the strongest alternative interpretation of active performance. Why accept or reject it here?<textarea rows="3" id="d22"></textarea></label><label>What evidence would change your performance judgment?<textarea rows="3" id="d23"></textarea></label><label>What change in facts would change your trading decision?<textarea rows="3" id="d24"></textarea></label><label>Exit in two sentences. Would you pay 1.00% annually for last year’s winner? Use one empirical finding.<textarea rows="3" id="d25"></textarea></label></dialog>
+ <script>const $=id=>document.getElementById(id);
+ async function published(hub,number){
+  if(location.protocol==='file:')return [];
+  const root=new URL(hub,location.href);
+  const result=await fetch(root,{cache:'no-store',credentials:'omit'});
+  if(!result.ok)throw Error('Hub unavailable');
+  const doc=new DOMParser().parseFromString(await result.text(),'text/html');
+  return Array.from(doc.querySelectorAll('#m05 .module-links a'),a=>new URL(a.getAttribute('href'),root))
+    .filter(u=>u.origin===location.origin && u.href.startsWith(new URL('m05/',root).href));
+}
+function downloads(urls,container){
+  for(const item of urls.filter(u=>u.pathname.includes('/m05/downloads/'))){
+    const a=document.createElement('a');
+    a.href=item.href;a.download='';a.textContent=item.pathname.endsWith('.pdf')?'Print packet':'Excel workbook';
+    container.append(a);
+  }
+}
+ published('../../index.html',2).then(urls=>downloads(urls,document.querySelector('.files'))).catch(()=>{});
+ const dialog=document.querySelector('dialog'),inputs=[...dialog.querySelectorAll('textarea,input:not([type=file])')],key='BUS369-M05-2027-L'+2,status=$('status');
+ const read=()=>Object.fromEntries(inputs.map(e=>[e.id,e.value]));
+ function restore(data){for(let el of inputs)if(typeof data[el.id]==='string')el.value=data[el.id]}
+ function persist(){try{localStorage.setItem(key,JSON.stringify(read()));status.textContent='Saved on device'}catch{status.textContent='Use Save a copy'}}
+ try{restore(JSON.parse(localStorage.getItem(key)||'{}'))}catch{}
+ dialog.oninput=e=>{if(e.target.id!=='file')persist()};
+ $('save').onclick=()=>{const a=document.createElement('a');a.download=key+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify({lesson:2,entries:read()},null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+ $('load').onclick=()=>$('file').click();
+ $('file').onchange=async e=>{try{const {lesson,entries}=JSON.parse(await e.target.files[0].text());if(!entries)throw Error();
+ if(lesson===2)restore(entries);else if(lesson===1&&2===2){
+ if(!/market/i.test(entries.t0r9)||!parseFloat(entries.t0r15)||!entries.t0r17||!entries.t0r22)throw Error();
+ restore({v6:entries.t0r15,v7:entries.t0r17,v8:entries.t0r22})}else throw Error();
+ persist();status.textContent='Loaded. Check the entries.'}catch{status.textContent='Check the file or enter the class ticket.'}e.target.value=''};
+ if($('common'))$('common').onclick=()=>{restore({v6:'',v7:'',v8:''});persist();$('v6').focus();status.textContent='Enter the class ticket.'};
+ </script></body></html>
